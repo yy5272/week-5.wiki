@@ -1,0 +1,7 @@
+In the introduction section, the author explores how Internet search engines, like Google, use algorithms to increase racial discrimination, sexism, and other forms of oppression in society. She points out that the results of these search engines are not objective, and actually reflect more biases in society.  
+
+In summary, the introduction set up the theoretical foundation for the book, shows how algorithms influence society's perception of minorities and women in invisible ways, and emphasizes the need for a critical examination of technology.  
+
+The author's point brings me to another example from life, where in recent years, many companies have started to use artificial intelligence and algorithmic tools to screen job applicants' resumes. However, the algorithm is trained on data on employees hired by the company over the past decade, most of whom are men, the algorithm tends to prioritize male resumes when screening. So it often reinforce existing gender and racial biases.  
+
+In order to avoid such a situation, I think we may be able to include more samples from different backgrounds to balance the data set, but i am not sure that, if we make excessive intervention and correction of the algorithm to avoid biases, whether the efficiency of the algorithm will be reduced?  
