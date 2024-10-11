@@ -4,4 +4,7 @@ My idea comes from the various moves of Chinese kung fu, where the movements cha
 Since people have four limbs and clocks only need three hands, I represented the hour hand by pointing both arms in the same direction and turning them together. The legs that look shorter represent minutes hand, and the legs that look longer represent seconds hand. What's more when the mouse clicks anywhere on the screen, a new kung fu action will randomly appear for one second.  
   
 screen shots    
-![clock screenshot](https://github.com/user-attachments/assets/cc644f8e-6afe-4afd-828b-9058bcee6057)
+![clock screenshot](https://github.com/user-attachments/assets/cc644f8e-6afe-4afd-828b-9058bcee6057)  
+
+mouse pressed   
+![mouse pressed](https://github.com/user-attachments/assets/92a6992e-09e1-49b5-b720-77fcb132d4ae)
